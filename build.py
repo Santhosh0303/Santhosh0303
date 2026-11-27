@@ -265,14 +265,12 @@ def hero():
     b.append(f'<g class="r"{delay(.1)}>{t(L, 92, "FILE No. 0303  ·  AI / LLM ENGINEER  ·  UK", 15, DIM, ls=4)}</g>')
     b.append(f'<g class="r"{delay(.25)}>{t(L, 176, "Sai Santhosh", 70, CREAM, weight="bold", family=SERIF)}</g>')
     b.append(f'<g class="r"{delay(.4)}>{t(L, 250, "Bellam Ramesh", 70, CREAM, weight="bold", family=SERIF)}</g>')
-    b.append(f'<g class="r"{delay(.9)}>{t(L, 336, "I build AI.", 36, CREAM, family=SERIF, italic=True)}</g>')
-    b.append(f'<g class="r"{delay(1.5)}>{t(L, 390, "Then I trust it.", 36, CREAM, family=SERIF, italic=True)}</g>')
-    b.append(f'<line class="draw" x1="{L - 4}" y1="378" x2="{L + 262}" y2="378" stroke="{RED}" stroke-width="5" '
-             f'stroke-linecap="round" stroke-dasharray="266" style="--len:266;animation-delay:2.3s"/>')
-    b.append(f'<g class="r"{delay(2.8)}><text x="{L}" y="444" font-size="36" fill="{CREAM}" font-family="{SERIF}" '
-             f'font-style="italic">Then I make it <tspan fill="{RED}" font-weight="bold">show its work.</tspan></text></g>')
+    b.append(f'<g class="r"{delay(.9)}>{t(L, 336, "I build AI that earns its trust.", 36, CREAM, family=SERIF, italic=True)}</g>')
+    b.append(f'<g class="r"{delay(1.5)}>{t(L, 390, "I test it like an analyst.", 36, CREAM, family=SERIF, italic=True)}</g>')
+    b.append(f'<g class="r"{delay(2.1)}><text x="{L}" y="444" font-size="36" fill="{CREAM}" font-family="{SERIF}" '
+             f'font-style="italic">I ship it like an <tspan fill="{RED}" font-weight="bold">engineer.</tspan></text></g>')
     # cursor rides as a tspan so it sits right after the text whatever the font's width
-    b.append(f'<g class="r"{delay(3.4)}><text x="{L}" y="500" font-size="17" fill="{DIM}">'
+    b.append(f'<g class="r"{delay(2.7)}><text x="{L}" y="500" font-size="17" fill="{DIM}">'
              f'half AI engineer · half data analyst · all receipts <tspan class="caret" fill="{RED}">█</tspan></text></g>')
     # legend: how to read the cards below
     b.append(f'<g class="r"{delay(3.7)}>'
@@ -312,7 +310,6 @@ def hero():
     css = (".feed{animation:feed 2.6s steps(26) .4s both}"
            f"@keyframes feed{{from{{transform:translateY(-{ph}px)}}to{{transform:none}}}}")
     b.append(f'<g clip-path="url(#feed)"><g class="feed">{"".join(pc)}</g></g>')
-    b.append(stamp(cx + 40, py + 250, "SHOWN ITS WORK", 22, 3.3, rot=-12))
     return svg(W, H, "".join(b), css)
 
 

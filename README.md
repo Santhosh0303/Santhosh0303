@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Sai Santhosh Bellam Ramesh, AI / LLM engineer, UK. I build AI. Then I trust it (crossed out). Then I make it show its work. Half AI engineer, half data analyst, all receipts. An audit receipt prints: AEPK heal vs recompute 2.44x, AEPK tests passing 355+, rural QA checks 71/71, PRS acceptance gates 32, prism published on PyPI, 5 private projects (ask me), blind trust 0.00. Stamped: shown its work. Legend: VERIFIED means a public repo you can open; CLASSIFIED means a private repo, walkthrough on request.">
+  <img src="assets/hero.svg" width="100%" alt="Sai Santhosh Bellam Ramesh, AI / LLM engineer, UK. I build AI that earns its trust. I test it like an analyst. I ship it like an engineer. Half AI engineer, half data analyst, all receipts. An audit receipt prints: AEPK heal vs recompute 2.44x, AEPK tests passing 355+, rural QA checks 71/71, PRS acceptance gates 32, prism published on PyPI, 5 private projects (ask me), blind trust 0.00. Legend: VERIFIED means a public repo you can open; CLASSIFIED means a private repo, walkthrough on request.">
 </p>
 
 <p align="center">
